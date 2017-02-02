@@ -38,6 +38,15 @@ Purpose: Writes the content of RDD to a text file or a set of text files to loca
 
 **Code:**
 
+import org.apache.spark.{SparkContext, SparkConf}
+
+  object SparkWordCount {
+
+    def main(args: Array[String]) {
+
+      System.setProperty("hadoop.home.dir","C:Users/dhema/Downloads/winutils.exe");
+      val sparkConf = new SparkConf().setAppName("SparkWordCount").setMaster("local[*]")
+      val sc = new SparkContext(sparkConf)
 
       val input = sc.textFile("input").flatMap(line => {line.split(" ")})
       val input1 = sc.textFile("input1").flatMap(line => {line.split(" ")})
