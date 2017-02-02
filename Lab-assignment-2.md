@@ -1,4 +1,3 @@
-# lab assignment 2 
 
 ## Introduction to Spark 
 
