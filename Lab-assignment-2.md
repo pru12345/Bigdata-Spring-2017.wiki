@@ -32,6 +32,10 @@ Purpose: execute function for each data element in RDD. Usually used to update a
 **saveAsTextFile(path)**
 Purpose: Writes the content of RDD to a text file or a set of text files to local file system/ HDFS
 
+## case in map reduce paradigm
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%201/documentation/Capture123.PNG) 
+
 **Code:**
 
 
