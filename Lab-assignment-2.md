@@ -1,6 +1,6 @@
-**# lab assignment 2 **
+# lab assignment 2 
 
-**## Introduction to Spark **
+## Introduction to Spark 
 
 a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
 
@@ -33,11 +33,12 @@ Purpose: execute function for each data element in RDD. Usually used to update a
 Purpose: Writes the content of RDD to a text file or a set of text files to local file system/ HDFS
 
 **Code:**
+
+
       val input = sc.textFile("input").flatMap(line => {line.split(" ")})
       val input1 = sc.textFile("input1").flatMap(line => {line.split(" ")})
       println("input text file is divided into strings ")
       input.foreach(println)
-
       val a= input.map(x=>(x,x.length.toDouble))//make a key value pair of (word , length of word)
       val asize=a.count()
       a.saveAsTextFile("output1")
