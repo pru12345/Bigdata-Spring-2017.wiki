@@ -23,9 +23,13 @@ Data set division :
 
 randomSplit(Array(0.65, 0.35))
 
-Parameters considered: Step size and iteration number are main parameter to be considered for moving out from local minimum and over fitting with the data set.
+Parameters: Step size and iteration number are main parameter to be considered for moving out from local minimum and over fitting with the data set. Tried with many combinations of iterations and step size of loss function  (MSE) .
+Data set is divided by a random spits , that's difficult to find the optimal weights for model and Considered the minimum Mse after many iterations. 
 
- 
- 
+Final result: 
 
+training Mean Squared Error = 7.382755107707165
+test Mean Squared Error = 7.569801455837684
+  
 2.Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.
+
