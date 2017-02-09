@@ -33,3 +33,22 @@ test Mean Squared Error = 7.569801455837684
   
 2.Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.
 
+Recognizing the activity the chimp do, Classifying weather it as sleeping , eating and moving . Considering 3 different classes and applying k nearest neighbors to find the clusters which help in estimating its activity. 
+
+sample data in data set:
+
+2 14 33 50
+24 56 31 67
+23 51 31 69
+
+val numClusters = 3
+val numIterations = 30
+
+sample output:
+
+([13.0,44.0,23.0,63.0],2)
+([15.0,49.0,25.0,63.0],1)
+([11.0,30.0,25.0,51.0],2)
+([21.0,54.0,31.0,69.0],0)
+
+  
