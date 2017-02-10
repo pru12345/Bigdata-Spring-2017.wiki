@@ -135,6 +135,12 @@ workflow :
 3) Annotations to each frame - clarifi ai.
 4) summarizing the output.
  
+Summarizing output by word histogram : 
+
+output 
+
+
+
 
 
 
