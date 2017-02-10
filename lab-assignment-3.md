@@ -29,7 +29,6 @@ Data set is divided by a random spits , that's difficult to find the optimal wei
 Linear regression code:
 
    val sc=new SparkContext(sparkConf)
-
     // Turn off Info Logger for Consolexxx
     Logger.getLogger("org").setLevel(Level.OFF);
     Logger.getLogger("akka").setLevel(Level.OFF);
@@ -91,6 +90,40 @@ sample output:
 ([15.0,49.0,25.0,63.0],1)
 ([11.0,30.0,25.0,51.0],2)
 ([21.0,54.0,31.0,69.0],0)
+
+k-mean clustering
+
+ 
+   def main(args: Array[String]): Unit = {
+   System.setProperty("hadoop.home.dir","C:\\Users\\Manikanta\\Documents\\UMKC Subjects\\PB\\hadoopforspark");
+
+    val sparkConf = new SparkConf().setAppName("SparkWordCount").setMaster("local[*]")
+
+    val sc=new SparkContext(sparkConf)
+
+    // Turn off Info Logger for Consolexxx
+    Logger.getLogger("org").setLevel(Level.OFF);
+    Logger.getLogger("akka").setLevel(Level.OFF);
+    // Load and parse the data
+    val data = sc.textFile("data/test1.txt")
+    val parsedData = data.map(s => Vectors.dense(s.split(' ').map(_.toDouble))).cache()
+
+    //Look at how training data is!
+    parsedData.foreach(f=>println(f))
+
+    // Cluster the data into two classes using KMeans
+    val numClusters = 3
+    val numIterations = 30
+    val clusters = KMeans.train(parsedData, numClusters, numIterations)
+
+    // Evaluate clustering by computing Within Set Sum of Squared Errors
+    val WSSSE = clusters.computeCost(parsedData)
+    println("Within Set Sum of Squared Errors = " + WSSSE)
+
+    //Look at how the clusters are in training data by making predictions
+    println("Clustering on training data: ")
+    clusters.predict(parsedData).zip(parsedData).foreach(f=>println(f._2,f._1)) 
+
 
 
 **3)summarizing the annotations from clarifiai api ** 
