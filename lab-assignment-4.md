@@ -1,1 +1,25 @@
-lab 4
+Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained.
+
+Data set : 
+
+We collected images from web , which made our class and data set. Tried to maintain variance with each image of class to make sure that the algorithm need to learn the required pattern accurately and can potentially preform well with test cases. 
+
+Data set :- [6 classes, each contain 6 instances]
+
+
+The classification problem :    
+
+This problem deals with the identification of a query image to which class it belongs to. Image classification problem that we considered have a problem of high dimensionality problem , Example average dimension of image have 540*600 px .As a solution for the curse of dimensinality we used SIFT transform to collect keypoint and their description of images. This reduces the dimensionality from 540*600 to n*128 .
+
+
+
+We then further reduced number of descriptors using a simple kmeans aggrigation . We see a lot of similar disruptions found between intra class images. This set of clusters become our code-book for BOW aggrigation 
+
+Bag of words Aggregation algorithm 
+
+Vocabulary - centers from kmeans 
+This gradually decrease the dimensinality to 1*n clusters , This is how we reduced our image a single row data.
+
+We extracted our features from our data set , here come the role of the classifier which make decision boundaries , in the feature space.
+
+Classifier used :- Random forests 
