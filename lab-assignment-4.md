@@ -6,6 +6,10 @@ We collected images from web , which made our class and data set. Tried to maint
 
 Data set :- [6 classes, each contain 6 instances]
 
+Some test cases classes of data set 
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%204/Screenshots/train3.png)
+
 
 The classification problem :    
 
