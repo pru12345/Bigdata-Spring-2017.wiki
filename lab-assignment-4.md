@@ -22,4 +22,7 @@ This gradually decrease the dimensinality to 1*n clusters , This is how we reduc
 
 We extracted our features from our data set , here come the role of the classifier which make decision boundaries , in the feature space.
 
-Classifier used :- Random forests 
+Classifier used :- Random forests
+
+They operate by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes or mean prediction of the individual trees.
+
