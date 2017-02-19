@@ -26,3 +26,21 @@ Classifier used :- Random forests
 
 They operate by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes or mean prediction of the individual trees.
 
+We have the space to tune our system by 
+
+1)changing clusters at the kmeans in the formation of vocabulary , number of iterations.
+2)Depth of random forests, number of iterations.  
+
+I had done with the three different number of clusters kmeans , Which results in below confusion matrices 
+
+Number of clusters :-100
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%204/Screenshots/kmeans100output.png) 
+
+Number of clusters :-300
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%204/Screenshots/kmeans300output.png)
+
+Number of clusters :-900
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%204/Screenshots/kmeans900.png)
