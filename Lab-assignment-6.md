@@ -18,10 +18,12 @@ A **dataset** with three images is taken from the given video and the features a
 **Random Tree generations**
 
 
-** Task 2**
+**Task 2**
 
 Write an Android application
+
 1)Image classification (fuzzy) and object detection through the Spark API
+
 2)Image classification/object detection using Clarifei API.
 
 **Image Prediction**
