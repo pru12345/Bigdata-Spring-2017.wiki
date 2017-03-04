@@ -10,13 +10,15 @@ A **dataset** with three images is taken from the given video and the features a
 
 
 **Object Detection results** 
-
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Selection_004.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Selection_005.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Selection_007.png)
 
 **Decision Tree  results**
-
-
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/dt2.png)
 **Random Tree generations**
-
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/rf1.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/rf2.png)
 
 **Task 2**
 
@@ -27,10 +29,11 @@ Write an Android application
 2)Image classification/object detection using Clarifei API.
 
 **Image Prediction**
-
-
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Gandhi.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Math.png)
 **Android Application with Clarifai And Spark**
-
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/sunscalapredict.PNG)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/sun.PNG)
 
 
 
