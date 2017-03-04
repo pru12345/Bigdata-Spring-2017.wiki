@@ -6,12 +6,12 @@ Aim of the project is to apply **fuzzy classification** to the sift features ext
 
 A **dataset** with three images is taken from the given video and the features are extracted from it.The below screenshot shows the dataset images.The images that are selected from the images are taken he features are extracted from it
 
-**OpenIMAJ **is an award-winning set of libraries and tools for multimedia content analysis and content generation. OpenIMAJ is very broad and contains everything from state-of-the-art computer vision (e.g. SIFT descriptors, salient region detection, face detection, etc.) and advanced data clustering, through to software that performs analysis on the content, layout and structure of webpages.
+**OpenIMAJ**is an award-winning set of libraries and tools for multimedia content analysis and content generation. OpenIMAJ is very broad and contains everything from state-of-the-art computer vision (e.g. SIFT descriptors, salient region detection, face detection, etc.) and advanced data clustering, through to software that performs analysis on the content, layout and structure of webpages.
 
-** Object Detection results** 
+**Object Detection results** 
 
 
-**Decision Tree  results **
+**Decision Tree  results**
 
 
 **Random Tree generations**
