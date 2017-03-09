@@ -40,7 +40,7 @@ Train and Test data Division
 
 Number of epoch - 450
 
-loss function used - Euclidean distance 
+loss function - Euclidean distance 
 
 optimizer - GradientDescent with learning rate 0.01 
 
@@ -53,10 +53,13 @@ Train error -
 ## Results 
 
 optimal m - 
+
 optimal intersect b - 
+
 Test error -
 
  plots 
 
 1- optimal linear model with data 
+
 2-Change between  W&b to optimal (W&b)
