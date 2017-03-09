@@ -59,7 +59,7 @@ optimal intersect b -
 
 Test error -
 
- plots 
+##  plots 
 
 1- optimal linear model with data 
 
