@@ -41,10 +41,15 @@ Tensorflow commands used
 ***
 
 `tf.placeholder  - Inserts a placeholder for a tensor that will be always fed.`
+
 `tf.Variable     -A variable maintains state in the graph across calls to run(). `
+
 `tf.add          -Add operation `
+
 `tf.reduce_sum   -Computes the sum of elements across dimensions of a tensor.`
+
 `tf.minimize     -Add operations to minimize loss by updating var_list.`
+
 `tf.Session()    -A class for running TensorFlow operations.`
 
 
