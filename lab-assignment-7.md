@@ -8,7 +8,6 @@ class id : 37
 
 Data Set / Description :- Boston Data set 
 
-`
 Notes
 ------
 Data Set Characteristics:  
@@ -82,4 +81,5 @@ Absolute mean square loss difference: 98.216`
 
 1- optimal linear model with data 
 ![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Selection_009.png)
+
 2-Change between  W&b to optimal (W&b)
