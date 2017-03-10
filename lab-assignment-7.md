@@ -34,7 +34,7 @@ Data Set Characteristics:
 
        Choosen CRIM to predict MEDV using linear regression 
 
-Tensorflow commands used 
+## Tensorflow commands
 
 
 ***
