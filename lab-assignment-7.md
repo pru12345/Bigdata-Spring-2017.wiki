@@ -45,22 +45,22 @@ loss function - Euclidean distance
 
 optimizer - GradientDescent with learning rate 0.01 
 
-Train error -
-
 
 ***
 
 
 ## Results 
 
-optimal m - 
+`Training cost= 132.579 
 
-optimal intersect b - 
+W= -0.427118 b= 25.8615 
 
-Test error -
+Testing... (Mean square loss Comparison)
+Testing cost= 34.363
+Absolute mean square loss difference: 98.216`
 
 ##  plots 
 
 1- optimal linear model with data 
-
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab6/documentation/Selection_009.png)
 2-Change between  W&b to optimal (W&b)
