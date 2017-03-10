@@ -74,8 +74,8 @@ optimizer - GradientDescent with learning rate 0.01
 
 W= -0.427118 b= 25.8615 
 
-Testing... (Mean square loss Comparison)
 Testing cost= 34.363
+
 Absolute mean square loss difference: 98.216`
 
 ##  plots 
