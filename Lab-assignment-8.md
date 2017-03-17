@@ -40,6 +40,6 @@ Max Weight
 
 Android app (Stereo vision video viewer)
 
-![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%208/documentation/Screenshot_20170315 205302.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%208/documentation/Screenshot_20170315-205302.png)
 
 ![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%208/documentation/Screenshot_20170316-232527.png)
