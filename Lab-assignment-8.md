@@ -20,16 +20,27 @@ parsing data
 
 
 _`data_path = "/home/prudhvi/Desktop/source/MNIST_SOFTMAX/data_new/CIFAR-10/data_batch_1"`_
+
 _`fo = open(data_path, 'rb')`_
+
 _`fo.seek(0)`_
+
 _`dict_ = (pickle.load(fo,encoding='bytes'))`_
+
 _`l=np.array(dict_[b'labels'])`_
+
 _`d=np.array(dict_[b'data'])`_
+
 _`fo.close()`_
+
 _`trX,tstX,trY,tstY = train_test_split(d,l , test_size=0.33, random_state=42)`_
+
 _`target=np.zeros((6700,10))`_
+
 _`for i in range(0,len(target)-1):`_
+
   _`x=trY[i]`_
+
   _`target[i-1][x]=1`_
 
 
