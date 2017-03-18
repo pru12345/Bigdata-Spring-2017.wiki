@@ -15,6 +15,8 @@ The dataset is divided into five training batches and one test batch, each with 
 
 ***
 parsing data 
+
+
 `
 
 data_path = "/home/prudhvi/Desktop/source/MNIST_SOFTMAX/data_new/CIFAR-10/data_batch_1"
