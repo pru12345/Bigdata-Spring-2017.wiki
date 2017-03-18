@@ -49,7 +49,7 @@ Results seen in Tensor Board
 
 Graph Model
 
-![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab%208/documentation/Selection_011.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/graph-run%3D.png)
 
 Weights Visualization 
 
