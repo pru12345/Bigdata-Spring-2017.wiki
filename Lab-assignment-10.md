@@ -36,6 +36,11 @@ after few iterations
 
 `**Final test** accuracy = 100.0% (N=17)`
 
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab_10/documentation/Selection_026.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab_10/documentation/Selection_022.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab_10/documentation/Selection_024.png)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab_10/documentation/Selection_025.png)
+
 
 Task 2 
 
