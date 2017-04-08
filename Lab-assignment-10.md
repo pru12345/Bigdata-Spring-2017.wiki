@@ -3,6 +3,7 @@ student name : suggala prudhvi sai
 class id : 37 
 
 ***
+Task 1 
 
 Transfer learning with Inception v4 
 
@@ -35,5 +36,7 @@ after few iterations
 
 `**Final test** accuracy = 100.0% (N=17)`
 
+
+Task 2 
 
 
