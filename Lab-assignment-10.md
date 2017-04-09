@@ -43,5 +43,9 @@ after few iterations
 
 
 Task 2 
+predication 
 
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab_10/documentation/task2.1.PNG) 
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab_10/documentation/task2.2.PNG)
 
