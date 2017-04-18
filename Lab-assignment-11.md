@@ -6,6 +6,9 @@ Google **show and tell** model
 
 ![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab11/Selection_033.png)
 
+
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab11/image.png)
+
 ### inference time  
 
 ![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab11/433226%20(1).jpg)
