@@ -36,8 +36,6 @@ Captions for image jiao4.jpg:
 
 <b><u>Task 2</u></b><br>
 Web based Q and A<br><b>a.</b>Develop a web based question and answering system similar to that covered in class<br> <b>b.</b>Develop Q & A that is related to your project.<br><br>
-<b><u>Installed on Heroku</u></b><br><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-11-LSTM/Documentation/2.1.PNG" width=450  /><br>
 <b><u>Question & Answer</u></b><br><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-11-LSTM/Documentation/2.2.PNG" width=450 /><br>
 <b><u>Web Simulator</u></b><br><br>
