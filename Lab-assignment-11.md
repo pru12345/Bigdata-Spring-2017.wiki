@@ -41,5 +41,5 @@ Web based Q and A<br><b>a.</b>Develop a web based question and answering system 
 <b><u>Question & Answer</u></b><br><br>
 ![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab11/2.2.PNG)
 <b><u>Web Simulator</u></b><br><br>
-![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab11/2.3.PNG)
+![](https://github.com/pru12345/Bigdata-Spring-2017/blob/master/lab11/Capture.PNG)
 <b>Tried Implementing Q & A based on the code given in the class but couldnt retrieve results</b><br>
